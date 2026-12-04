@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 848,
       "digest": null,
-      "download_count": 28646,
+      "download_count": 28988,
       "created_at": "2024-02-21T04:43:12Z",
       "updated_at": "2024-02-21T04:43:12Z",
       "browser_download_url": "https://github.com/robscott/kube-capacity/releases/download/v0.8.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 11284620,
       "digest": null,
-      "download_count": 23270,
+      "download_count": 23286,
       "created_at": "2024-02-21T04:43:08Z",
       "updated_at": "2024-02-21T04:43:10Z",
       "browser_download_url": "https://github.com/robscott/kube-capacity/releases/download/v0.8.0/kube-capacity_v0.8.0_darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 11888232,
       "digest": null,
-      "download_count": 8943,
+      "download_count": 8945,
       "created_at": "2024-02-21T04:43:10Z",
       "updated_at": "2024-02-21T04:43:11Z",
       "browser_download_url": "https://github.com/robscott/kube-capacity/releases/download/v0.8.0/kube-capacity_v0.8.0_darwin_x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10139228,
       "digest": null,
-      "download_count": 194007,
+      "download_count": 194125,
       "created_at": "2024-02-21T04:43:10Z",
       "updated_at": "2024-02-21T04:43:11Z",
       "browser_download_url": "https://github.com/robscott/kube-capacity/releases/download/v0.8.0/kube-capacity_v0.8.0_linux_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 11278707,
       "digest": null,
-      "download_count": 253766,
+      "download_count": 254461,
       "created_at": "2024-02-21T04:43:10Z",
       "updated_at": "2024-02-21T04:43:11Z",
       "browser_download_url": "https://github.com/robscott/kube-capacity/releases/download/v0.8.0/kube-capacity_v0.8.0_linux_x86_64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10971465,
       "digest": null,
-      "download_count": 60,
+      "download_count": 61,
       "created_at": "2024-02-21T04:43:09Z",
       "updated_at": "2024-02-21T04:43:10Z",
       "browser_download_url": "https://github.com/robscott/kube-capacity/releases/download/v0.8.0/kube-capacity_v0.8.0_windows_i386.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 11620178,
       "digest": null,
-      "download_count": 1980,
+      "download_count": 1982,
       "created_at": "2024-02-21T04:43:08Z",
       "updated_at": "2024-02-21T04:43:10Z",
       "browser_download_url": "https://github.com/robscott/kube-capacity/releases/download/v0.8.0/kube-capacity_v0.8.0_windows_x86_64.zip"

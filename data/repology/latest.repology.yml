@@ -99,6 +99,30 @@
     - fallback-mnt-nix@repology
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: kube-capacity
+  binname: kube-capacity
+  visiblename: kube-capacity
+  version: 0.4.0
+  origversion: 0.4.0-1
+  status: outdated
+  summary: A simple CLI that provides an overview of the resource requests, limits, and utilization in a Kubernetes cluster
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: kube-capacity-bin
+  binname: kube-capacity-bin
+  visiblename: kube-capacity-bin
+  version: v0.8.0
+  origversion: v0.8.0-3
+  status: outdated
+  summary: A simple CLI that provides an overview of the resource requests, limits, and utilization in a Kubernetes cluster
+  maintainers:
+    - justinhung@aur
+  licenses:
+    - Apache-2.0
 - repo: wakemeops
   subrepo: devops
   binname: kube-capacity
